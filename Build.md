@@ -23,8 +23,6 @@ the dependencies (Closure is the main one):
     cd blockly-games/
     make deps
 
-If `make deps` fails with an error, try running it again and see if it gets farther.  Pulling code from Github can sometimes be flaky.
-
 ## Build English
 
 The next step is to build all the English versions of the applications:
@@ -35,7 +33,7 @@ There shouldn't be any errors.
 
 ## Build all Languages
 
-Optionally, you might wish to build all the languages, not just English. Be
+Optionally, you might wish to build all 50+ languages, not just English. Be
 warned that this takes approximately *4 hours*, so this may be something you
 should do overnight.
 
@@ -60,6 +58,20 @@ games:
     make gallery-en
 
 The previously mentioned `make en` is just a shortcut for all the above commands.
+
+One can also build a single game in all 50+ languages:
+
+    make index
+    make puzzle
+    make maze
+    make bird
+    make turtle
+    make movie
+    make music
+    make pond-docs
+    make pond-tutor
+    make pond-duck
+    make gallery
 
 ## Test Locally
 
