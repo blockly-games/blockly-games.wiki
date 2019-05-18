@@ -34,7 +34,7 @@ There shouldn't be any errors.
 ## Build all Languages
 
 Optionally, you might wish to build all 50+ languages, not just English. Be
-warned that this takes approximately *4 hours*, so this may be something you
+warned that this takes approximately *2 hours*, so this may be something you
 should do overnight.
 
     make languages
