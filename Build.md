@@ -1,4 +1,4 @@
-Developers of [Blockly Games](https://blockly-games.appspot.com/) need to build
+Developers of [Blockly Games](https://blockly.games/) need to build
 the project in order to make changes.
 
 ## Get the Code
@@ -18,48 +18,23 @@ Or just download a ZIP:
 ## Get the Dependencies
 
 Enter the Blockly Games directory you just created, and get/build
-the dependencies (Closure is the main one):
+the dependencies (Blockly, Closure Compiler, JS-Interpreter, Babel, Ace, SoundJS):
 
     cd blockly-games/
     make deps
 
-## Build English
+## Build all the Games
 
-The next step is to build all the English versions of the applications:
+The next step is to build all the games:
 
-    make en
+    make games
 
-There shouldn't be any errors.
-
-## Build all Languages
-
-Optionally, you might wish to build all 50+ languages, not just English. Be
-warned that this takes approximately *2 hours*, so this may be something you
-should do overnight.
-
-    make languages
+It takes about two minutes.  There shouldn't be any errors.
 
 ## Build one Game
 
-While developing a game, it is nice to be able to quickly recompile only the
-English version of a single game. Here are the build commands for the existing
-games:
-
-    make index-en
-    make puzzle-en
-    make maze-en
-    make bird-en
-    make turtle-en
-    make movie-en
-    make music-en
-    make pond-docs-en
-    make pond-tutor-en
-    make pond-duck-en
-    make gallery-en
-
-The previously mentioned `make en` is just a shortcut for all the above commands.
-
-One can also build a single game in all 50+ languages:
+While developing a game, it is nice to be able to quickly recompile only
+a single game. Here are the build commands for the existing games:
 
     make index
     make puzzle
@@ -68,28 +43,24 @@ One can also build a single game in all 50+ languages:
     make turtle
     make movie
     make music
-    make pond-docs
     make pond-tutor
     make pond-duck
     make gallery
 
+The previously mentioned `make games` is just a shortcut for all the above commands.
+
 ## Test Locally
 
-Point a browser at `blockly-games/appengine/index.html?lang=en` and you should
+Point a browser at `blockly-games/appengine/index.html` and you should
 see all the games.
-
-You may notice in the browser's console that there's a failed request for
-`file:///common/storage.js` on every game page.  That's normal, storage is only
-available when run on App Engine.
 
 ## Debug Mode
 
 To avoid having to recompile after small changes, visit
-[/admin](https://blockly-games.appspot.com/admin)
+[/admin](https://blockly.games/admin)
 (or `blockly-games/appengine/admin.html` if being served directly off a file system)
 to switch to uncompressed mode.
 
-Now you can just press reload in the browser to get the
-latest version after most changes. Note that edits to the Closure Templates
-(`*.soy`) and changes to dependencies (`goog.require`) still require a
-recompile.
+Now you can just press reload in the browser to get the latest
+version after most changes. Note that changes to dependencies
+(`goog.require`) still require a recompile.
