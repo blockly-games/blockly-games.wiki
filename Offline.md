@@ -1,7 +1,7 @@
 ![Blockly Games Offline](title-offline.png)
 
 Got limited or unreliable Internet?  Download a full copy of
-[Blockly Games](https://blockly-games.appspot.com/) using the links below.
+[Blockly Games](https://blockly.games/) using the links below.
 Choose your language (3.8 MB compressed, 6.7 MB uncompressed):
 
 * [Asụsụ Igbo](https://github.com/google/blockly-games/raw/offline/generated/blockly-games-ig.zip)
@@ -66,7 +66,7 @@ be distributed on an intranet, CD, USB drive, or any other storage media.
 
 ### Limitations
 
-Using the online version of [Blockly Games](https://blockly-games.appspot.com/)
+Using the online version of [Blockly Games](https://blockly.games/)
 is preferable since running offline eliminates some features:
 
 * Language (English, Chinese, Hebrew, etc) is fixed and may not be changed using a dropdown menu.
