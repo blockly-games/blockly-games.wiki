@@ -7,10 +7,6 @@ First, download the source code.  Git is the easiest:
 
     git clone https://github.com/google/blockly-games.git
 
-Or use Subversion:
-
-    svn checkout https://github.com/google/blockly-games
-
 Or just download a ZIP:
 
     https://github.com/google/blockly-games/archive/master.zip
@@ -51,14 +47,13 @@ The previously mentioned `make games` is just a shortcut for all the above comma
 
 ## Test Locally
 
-Point a browser at `blockly-games/appengine/index.html` and you should
-see all the games.
+Point a browser at `blockly-games/server/html/index.html` and you should see all the games.
 
 ## Debug Mode
 
 To avoid having to recompile after small changes, visit
 [/admin](https://blockly.games/admin)
-(or `blockly-games/appengine/admin.html` if being served directly off a file system)
+(or `blockly-games/server/html/admin.html` if being served directly off a file system)
 to switch to uncompressed mode.
 
 Now you can just press reload in the browser to get the latest
